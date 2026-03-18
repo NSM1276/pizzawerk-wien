@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzawerk Wien – Pizza & More | 1120 Wien</title>
+    <meta name="description" content="Hausgemachte Pizza, Burger, Hot Dogs & mehr in Wien 1120. Täglich ab 10:30 Uhr. Lieferservice & Abholung.">
+    <meta property="og:title" content="Pizzawerk Wien – Pizza & More">
+    <meta property="og:description" content="Hausgemachte Pizza, Burger, Hot Dogs & mehr. Otto-Bondy-Platz 2, 1120 Wien.">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <a class="nav-logo" href="#"><span>Pizza</span>werk</a>
+    <ul class="nav-links">
+        <li><a href="#speisekarte">Speisekarte</a></li>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#bewertungen">Bewertungen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a href="tel:+43" class="nav-order">Jetzt bestellen</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-bg-img"></div>
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+        <div class="hero-tag">🍕 Wien · 1120 · Otto-Bondy-Platz 2</div>
+        <h1>PIZZA<br>&amp; MORE</h1>
+        <p class="hero-sub">
+            Hausgemachte <strong>Burger, Pizza & Hot Dogs</strong> —<br>
+            plus Burritos, Quesadillas & Veggie-Optionen.<br>
+            Abholung & Lieferservice täglich ab 10:30 Uhr.
+        </p>
+        <div class="hero-btns">
+            <a href="#speisekarte" class="btn btn-fire">🍕 Zur Speisekarte</a>
+            <a href="#kontakt" class="btn btn-ghost">Tisch reservieren</a>
+        </div>
+        <div class="status-pill">
+            <div class="dot"></div>
+            Lieferservice: 11:00 – 20:30 Uhr
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="hero-food-grid">
+            <div class="hero-food-card">
+                <img src="pizza.webp" alt="Pizza">
+                <p>Pizza</p>
+            </div>
+            <div class="hero-food-card">
+                <img src="burger.webp" alt="Burger">
+                <p>Burger</p>
+            </div>
+            <div class="hero-food-card">
+                <img src="hotdog.webp" alt="Hot Dog">
+                <p>Hot Dog</p>
+            </div>
+            <div class="hero-food-card">
+                <img src="burrito.webp" alt="Burrito">
+                <p>Burrito</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-track">
+        <span>🍕 Pizza</span><span>·</span>
+        <span>🍔 Burger</span><span>·</span>
+        <span>🌭 Hot Dogs</span><span>·</span>
+        <span>🌯 Burritos</span><span>·</span>
+        <span>🫓 Quesadillas</span><span>·</span>
+        <span>🥗 Veggie</span><span>·</span>
+        <span>🥤 Amerikanische Getränke</span><span>·</span>
+        <span>📍 1120 Wien</span><span>·</span>
+        <span>🍕 Pizza</span><span>·</span>
+        <span>🍔 Burger</span><span>·</span>
+        <span>🌭 Hot Dogs</span><span>·</span>
+        <span>🌯 Burritos</span><span>·</span>
+        <span>🫓 Quesadillas</span><span>·</span>
+        <span>🥗 Veggie</span><span>·</span>
+        <span>🥤 Amerikanische Getränke</span><span>·</span>
+        <span>📍 1120 Wien</span><span>·</span>
+    </div>
+</div>
+
+<!-- SPEISEKARTE -->
+<div id="speisekarte">
+    <div class="section">
+        <div class="reveal">
+            <span class="section-label">Was wir machen</span>
+            <h2>Unsere <span>Spezialitäten</span></h2>
+            <p class="section-desc">Alles hausgemacht — von der knusprigen Pizza bis zum saftigen Burger. Frisch zubereitet, mit Liebe gemacht.</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <span class="menu-emoji">🍕</span>
+                <h3>Pizza</h3>
+                <p>Klassische und kreative Pizzen aus dem Holzofen — knusprig, saftig und mit frischen Zutaten belegt.</p>
+            </div>
+            <div class="menu-card">
+                <span class="menu-emoji">🍔</span>
+                <h3>Hausgemachte Burger</h3>
+                <p>Saftige Patties, knusprige Buns, hausgemachte Saucen — Burger wie sie sein sollen.</p>
+            </div>
+            <div class="menu-card">
+                <span class="menu-emoji">🌭</span>
+                <h3>Hot Dogs</h3>
+                <p>American Style Hot Dogs mit verschiedenen Toppings und Saucen nach Wahl.</p>
+            </div>
+            <div class="menu-card">
+                <span class="menu-emoji">🌯</span>
+                <h3>Burritos & Quesadillas</h3>
+                <p>Mexikanische Küche trifft Wiener Qualität — vollgepackt mit frischen Zutaten.</p>
+            </div>
+            <div class="menu-card">
+                <span class="menu-emoji">🥗</span>
+                <h3>Veggie Optionen</h3>
+                <p>Für alle ohne Fleisch: leckere vegetarische Alternativen quer durch die gesamte Karte.</p>
+            </div>
+            <div class="menu-card">
+                <span class="menu-emoji">🥤</span>
+                <h3>Amerikanische Getränke</h3>
+                <p>Exklusive US-Softdrinks und Spezialitäten — der perfekte Begleiter zu jedem Gericht.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ÜBER UNS -->
+<section id="ueber-uns" class="section">
+    <div class="ueber-grid">
+        <div class="ueber-text reveal">
+            <span class="section-label">Wer wir sind</span>
+            <h2>Ihr Lieblingslokal<br>in <span>Wien</span></h2>
+            <p>Bei Pizzawerk steht Qualität an erster Stelle. Jedes Gericht wird frisch zubereitet — von der knusprigen Pizza aus dem Holzofen bis zum saftigen Burger.</p>
+            <p>Unser Team freut sich täglich darauf, Sie mit echtem Geschmack zu verwöhnen. Schnell, freundlich und immer frisch.</p>
+            <div class="ueber-stats">
+                <div class="ueber-stat reveal">
+                    <strong data-target="4.1" data-suffix="★">0★</strong>
+                    <span>Google Rating</span>
+                </div>
+                <div class="ueber-stat reveal">
+                    <strong data-target="100" data-suffix="%">0%</strong>
+                    <span>Frisch täglich</span>
+                </div>
+                <div class="ueber-stat reveal">
+                    <strong>Wien</strong>
+                    <span>1120 Meidling</span>
+                </div>
+            </div>
+        </div>
+        <div class="ueber-visual reveal">
+            <div class="visual-box">
+                <img src="pizza.webp" alt="Pizza">
+            </div>
+            <div class="visual-box">
+                <img src="about.webp" alt="Unser Restaurant">
+            </div>
+            <div class="visual-box featured">
+                <span class="em">👨‍🍳</span>
+                <p>Täglich frisch zubereitet</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<div id="bewertungen">
+    <div class="section">
+        <div class="reveal" style="text-align:center;">
+            <span class="section-label">Was unsere Gäste sagen</span>
+            <h2>Kundenbewertungen</h2>
+        </div>
+        <div class="rating-hero reveal">
+            <div class="rating-number" data-target="4.1">0</div>
+            <div>
+                <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+                <div class="rating-count">Basierend auf Google Bewertungen</div>
+            </div>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">„Beste Pizza in 1120! Immer frisch aus dem Holzofen, freundliches Personal und faire Preise. Komme jede Woche."</p>
+                <div class="review-author">— Thomas K., Wien</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">„Der Burger ist wirklich unglaublich — saftig, hausgemacht und mit viel Belag. Schnelle Lieferung, alles top!"</p>
+                <div class="review-author">— Maria S., Wien</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">„Tolles Preis-Leistungs-Verhältnis. Der Burrito ist mein absoluter Favorit. Sehr empfehlenswert!"</p>
+                <div class="review-author">— Ali M., Wien</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- INFO STRIP -->
+<div class="info-strip" id="info">
+    <div class="info-inner reveal">
+        <div class="info-item">
+            <div class="ico">🕐</div>
+            <h4>Öffnungszeiten</h4>
+            <p>Täglich ab 10:30 Uhr<br>Lieferservice: 11:00–20:30</p>
+        </div>
+        <div class="info-item">
+            <div class="ico">📍</div>
+            <h4>Adresse</h4>
+            <p>Otto-Bondy-Platz 2<br>1120 Wien, EG</p>
+        </div>
+        <div class="info-item">
+            <div class="ico">🛵</div>
+            <h4>Lieferservice</h4>
+            <p>Direkt zu Ihnen nach Hause —<br>schnell & heiß</p>
+        </div>
+        <div class="info-item">
+            <div class="ico">🥡</div>
+            <h4>Abholung</h4>
+            <p>Bestellen & selbst abholen —<br>kein Warten</p>
+        </div>
+    </div>
+</div>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="section">
+    <div class="reveal" style="margin-bottom:48px;">
+        <span class="section-label">Wir freuen uns auf Sie</span>
+        <h2>Kontakt & <span>Reservierung</span></h2>
+        <p class="section-desc">Reservieren Sie Ihren Tisch oder stellen Sie uns eine Frage — wir melden uns schnell zurück.</p>
+    </div>
+    <div class="kontakt-box reveal">
+        <div>
+            <h3>Pizzawerk <span style="color:var(--orange)">Wien</span></h3>
+            <div class="k-row"><div class="k-ico">📍</div><span>Otto-Bondy-Platz 2, 1120 Wien</span></div>
+            <div class="k-row"><div class="k-ico">🕐</div><span>Täglich ab 10:30 · Lieferservice 11–20:30</span></div>
+            <div class="k-row"><div class="k-ico">📞</div><span><a href="tel:+43">Auf Anfrage</a></span></div>
+            <div class="k-row"><div class="k-ico">🛵</div><span>Online-Bestellung verfügbar</span></div>
+            <div class="map-wrap">
+                <span class="map-text">📍 Otto-Bondy-Platz 2, 1120 Wien</span>
+            </div>
+        </div>
+        <div>
+            <div class="form-group">
+                <label>Ihr Name</label>
+                <input type="text" placeholder="Max Mustermann">
+            </div>
+            <div class="form-group">
+                <label>Telefon / E-Mail</label>
+                <input type="text" placeholder="+43 ...">
+            </div>
+            <div class="form-group">
+                <label>Anliegen</label>
+                <select>
+                    <option>Tischreservierung</option>
+                    <option>Bestellung / Abholung</option>
+                    <option>Catering-Anfrage</option>
+                    <option>Sonstiges</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Nachricht</label>
+                <textarea placeholder="Wie viele Personen? Wann? Besondere Wünsche?"></textarea>
+            </div>
+            <button class="btn btn-fire" style="width:100%;justify-content:center;">Anfrage senden 🍕</button>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-logo"><span>Pizza</span>werk Wien</div>
+    <p>Otto-Bondy-Platz 2 · 1120 Wien · Täglich ab 10:30 Uhr</p>
+    <p><a href="#">Impressum</a> · <a href="#">Datenschutz</a> · © 2026 Pizzawerk Wien</p>
+</footer>
+
+<script>
+// ── CANVAS PARTICLES ──
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+const particles = [];
+for (let i = 0; i < 70; i++) {
+    particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2.2 + 0.4,
+        dx: (Math.random() - 0.5) * 0.7,
+        dy: (Math.random() - 0.5) * 0.7,
+        alpha: Math.random() * 0.55 + 0.15
+    });
+}
+
+function drawParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(232, 114, 12, ${p.alpha})`;
+        ctx.fill();
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+    });
+    requestAnimationFrame(drawParticles);
+}
+drawParticles();
+
+// ── SCROLL STAGGER ANIMATIONS ──
+const fadeEls = document.querySelectorAll(
+    '.menu-card, .review-card, .ueber-stat, .info-item, .hero-food-card, .k-row'
+);
+fadeEls.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+});
+
+const scrollObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+            setTimeout(() => {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }, i * 80);
+            scrollObserver.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.1 });
+
+fadeEls.forEach(el => scrollObserver.observe(el));
+
+// ── REVEAL CLASSES ──
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            revealObserver.unobserve(e.target);
+        }
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ── COUNTER ANIMATION ──
+function animateNumber(el, target, suffix = '') {
+    let current = 0;
+    const step = target / 60;
+    const interval = setInterval(() => {
+        current += step;
+        if (current >= target) {
+            current = target;
+            clearInterval(interval);
+        }
+        el.textContent = Number.isInteger(target)
+            ? Math.ceil(current) + suffix
+            : current.toFixed(1) + suffix;
+    }, 25);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const el = entry.target;
+            const target = parseFloat(el.getAttribute('data-target'));
+            const suffix = el.getAttribute('data-suffix') || '';
+            if (!isNaN(target)) animateNumber(el, target, suffix);
+            counterObserver.unobserve(el);
+        }
+    });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+</script>
+
+</body>
+</html>
